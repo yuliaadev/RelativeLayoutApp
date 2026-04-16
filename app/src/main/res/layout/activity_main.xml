@@ -1,0 +1,227 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="16dp"
+    android:background="#121212">
+
+    <TextView
+        android:id="@+id/title"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Playlist Lagu"
+        android:textColor="#FFFFFF"
+        android:textSize="22sp"
+        android:textStyle="bold"
+        android:gravity="center"
+        android:layout_marginTop="16dp"
+        android:layout_marginBottom="28dp"/>
+
+    <RelativeLayout
+        android:id="@+id/card1"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="#1E1E1E"
+        android:padding="16dp"
+        android:elevation="6dp"
+        android:layout_below="@id/title">
+
+        <ImageView
+            android:id="@+id/img1"
+            android:layout_width="70dp"
+            android:layout_height="70dp"
+            android:src="@drawable/coverlagu"
+            android:scaleType="centerCrop"/>
+
+        <TextView
+            android:id="@+id/judul1"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Somebody's Pleasure"
+            android:textColor="#FFFFFF"
+            android:textStyle="bold"
+            android:textSize="16sp"
+            android:layout_toEndOf="@id/img1"
+            android:layout_marginStart="12dp"/>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Aziz Hedra"
+            android:textColor="#B3B3B3"
+            android:layout_below="@id/judul1"
+            android:layout_toEndOf="@id/img1"
+            android:layout_marginStart="12dp"
+            android:layout_marginTop="4dp"/>
+    </RelativeLayout>
+
+    <RelativeLayout
+        android:id="@+id/card2"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="#1E1E1E"
+        android:padding="16dp"
+        android:elevation="6dp"
+        android:layout_below="@id/card1"
+        android:layout_marginTop="12dp">
+
+        <ImageView
+            android:id="@+id/img2"
+            android:layout_width="70dp"
+            android:layout_height="70dp"
+            android:src="@drawable/purapura_lupa"
+            android:scaleType="centerCrop"/>
+
+        <TextView
+            android:id="@+id/judul2"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Pura Pura Lupa"
+            android:textColor="#FFFFFF"
+            android:textStyle="bold"
+            android:textSize="16sp"
+            android:layout_toEndOf="@id/img2"
+            android:layout_marginStart="12dp"/>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Mahen"
+            android:textColor="#B3B3B3"
+            android:layout_below="@id/judul2"
+            android:layout_toEndOf="@id/img2"
+            android:layout_marginStart="12dp"
+            android:layout_marginTop="4dp"/>
+    </RelativeLayout>
+
+    <RelativeLayout
+        android:id="@+id/card3"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="#1E1E1E"
+        android:padding="16dp"
+        android:elevation="6dp"
+        android:layout_below="@id/card2"
+        android:layout_marginTop="12dp">
+
+        <ImageView
+            android:id="@+id/img3"
+            android:layout_width="70dp"
+            android:layout_height="70dp"
+            android:src="@drawable/blue"
+            android:scaleType="centerCrop"/>
+
+        <TextView
+            android:id="@+id/judul3"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Blue"
+            android:textColor="#FFFFFF"
+            android:textStyle="bold"
+            android:textSize="16sp"
+            android:layout_toEndOf="@id/img3"
+            android:layout_marginStart="12dp"/>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Yung Kai"
+            android:textColor="#B3B3B3"
+            android:layout_below="@id/judul3"
+            android:layout_toEndOf="@id/img3"
+            android:layout_marginStart="12dp"
+            android:layout_marginTop="4dp"/>
+    </RelativeLayout>
+
+    <RelativeLayout
+        android:id="@+id/card4"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="#1E1E1E"
+        android:padding="16dp"
+        android:elevation="6dp"
+        android:layout_below="@id/card3"
+        android:layout_marginTop="12dp">
+
+        <ImageView
+            android:id="@+id/img4"
+            android:layout_width="70dp"
+            android:layout_height="70dp"
+            android:src="@drawable/perunggu"
+            android:scaleType="centerCrop"/>
+
+        <TextView
+            android:id="@+id/judul4"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="33x"
+            android:textColor="#FFFFFF"
+            android:textStyle="bold"
+            android:textSize="16sp"
+            android:layout_toEndOf="@id/img4"
+            android:layout_marginStart="12dp"/>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Perunggu"
+            android:textColor="#B3B3B3"
+            android:layout_below="@id/judul4"
+            android:layout_toEndOf="@id/img4"
+            android:layout_marginStart="12dp"
+            android:layout_marginTop="4dp"/>
+    </RelativeLayout>
+
+    <RelativeLayout
+        android:id="@+id/card5"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="#1E1E1E"
+        android:padding="16dp"
+        android:elevation="6dp"
+        android:layout_below="@id/card4"
+        android:layout_marginTop="12dp">
+
+        <ImageView
+            android:id="@+id/img5"
+            android:layout_width="70dp"
+            android:layout_height="70dp"
+            android:src="@drawable/aboutyou"
+            android:scaleType="centerCrop"/>
+
+        <TextView
+            android:id="@+id/judul5"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="About You"
+            android:textColor="#FFFFFF"
+            android:textStyle="bold"
+            android:textSize="16sp"
+            android:layout_toEndOf="@id/img5"
+            android:layout_marginStart="12dp"/>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="The 1975"
+            android:textColor="#B3B3B3"
+            android:layout_below="@id/judul5"
+            android:layout_toEndOf="@id/img5"
+            android:layout_marginStart="12dp"
+            android:layout_marginTop="4dp"/>
+    </RelativeLayout>
+
+    <TextView
+        android:id="@+id/footer"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="© My Playlist App"
+        android:textColor="#B3B3B3"
+        android:gravity="center"
+        android:layout_below="@id/card5"
+        android:layout_marginTop="28dp"/>
+</RelativeLayout>
+
